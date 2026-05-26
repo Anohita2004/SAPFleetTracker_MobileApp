@@ -1,0 +1,10 @@
+{
+  "appId": "com.infocus.fleetdriver",
+  "appName": "Fleet Driver",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
